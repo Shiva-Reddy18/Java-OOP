@@ -1,0 +1,17 @@
+abstract class Exam{
+    abstract void calculateMarks();
+}
+
+class InternalExam extends Exam{
+    void calculateMarks(){
+        int marks=40+45;
+        System.out.println("total marks: "+marks);
+    }
+}
+
+public class Main6{
+    public static void main(String[] args){
+        Exam e=new InternalExam();
+        e.calculateMarks();
+    }
+}
